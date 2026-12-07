@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Swapnapuron Amtala project imagery, lake views and floor plans.">
+    <title>Project Gallery | Swapnapuron Amtala</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variable.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="pg-container">
+        <header class="header"><div class="header-top-box">
+            <nav aria-label="Main navigation"><ul class="navlist" id="main-nav">
+                <li><a href="../index.html">Home</a></li><li><a href="amenities.html">Amenities</a></li><li><a class="active" aria-current="page" href="gallery.html">Gallery</a></li><li><a href="floor-plans.html">Floor plan</a></li><li><a href="location.html">Connectivity</a></li><li><button class="close-btn" type="button" aria-label="Close navigation">&times;</button></li>
+            </ul></nav>
+            <a class="head-logo" href="../index.html" aria-label="Swapnapuron home"><span class="logo-fallback" aria-hidden="true">S</span><img src="../img/img-logo.png" alt="" onerror="this.style.display='none';this.previousElementSibling.style.display='grid'"></a>
+            <div class="header-r-box"><p class="rera-number">RERA Number:<br>WBRERA/P/SOU/2024/001225</p><a class="theme-btn contact-btn" href="contact.html"><span class="contact-dot" aria-hidden="true"></span>Contact Now</a></div>
+            <button class="menu-btn" type="button" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false">&#9776;</button>
+        </div></header>
+        <main class="inner-main">
+            <section class="inner-hero"><img src="../img/image.png" alt="" aria-hidden="true"><div class="inner-hero-copy">
+                <p class="inner-eyebrow">A closer look</p><h1>Swapnapuron in pictures</h1><p>Explore the available project render, landscape imagery, location map and floor plan references.</p>
+                <div class="inner-hero-actions"><a class="theme-btn" href="amenities.html">Explore amenities</a><a class="theme-btn secondary" href="booking.html">Plan a visit</a></div>
+            </div></section>
+            <section class="inner-section">
+                <div class="inner-container">
+                    <div class="inner-section-heading"><h2>Project gallery</h2><p>Select a category or open any image for a larger view.</p></div>
+                    <div class="filter-bar" role="group" aria-label="Filter gallery">
+                        <button class="filter-button" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
+                        <button class="filter-button" type="button" data-gallery-filter="residences" aria-pressed="false">Residences</button>
+                        <button class="filter-button" type="button" data-gallery-filter="nature" aria-pressed="false">Nature</button>
+                        <button class="filter-button" type="button" data-gallery-filter="plans" aria-pressed="false">Plans</button>
+                        <button class="filter-button" type="button" data-gallery-filter="location" aria-pressed="false">Location</button>
+                    </div>
+                    <div class="gallery-grid">
+                        <article class="gallery-card" data-gallery-card data-category="residences"><button type="button" data-lightbox data-caption="Residential buildings beside the lake"><img src="../img/hero section.png" alt="Swapnapuron residential buildings beside the lake"><span>Residential buildings &amp; lake</span></button></article>
+                        <article class="gallery-card" data-gallery-card data-category="nature"><button type="button" data-lightbox data-caption="Water and lotus flowers"><img src="../img/image.png" alt="Lotus flowers on a quiet pond"><span>Water &amp; landscape</span></button></article>
+                        <article class="gallery-card" data-gallery-card data-category="location"><button type="button" data-lightbox data-caption="Map around Amtala"><img src="../img/map.png" alt="Map showing Amtala and nearby roads"><span>Amtala location map</span></button></article>
+                        <article class="gallery-card" data-gallery-card data-category="plans"><button type="button" data-lightbox data-caption="Phase III Block 1 — Ground Floor Plan"><img src="../img/project1.png" alt="Phase III Block 1 ground floor plan"><span>Ground floor plan</span></button></article>
+                        <article class="gallery-card" data-gallery-card data-category="plans"><button type="button" data-lightbox data-caption="Phase III Block 1 — Typical Floor Plan"><img src="../img/project2.png" alt="Phase III Block 1 typical floor plan"><span>Typical floor plan</span></button></article>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <dialog class="image-dialog" aria-label="Gallery image preview"><button class="dialog-close" type="button" data-dialog-close>Close</button><img alt=""><p></p></dialog>
+        <footer class="inner-footer"><div class="inner-container"><div class="inner-footer-grid">
+            <div><h2>Swapnapuron Amtala</h2><p>See the project and its setting, then get in touch to arrange a visit.</p></div>
+            <div><h3>Explore</h3><ul><li><a href="about.html">About</a></li><li><a href="amenities.html">Amenities</a></li><li><a href="floor-plans.html">Floor plans</a></li><li><a href="location.html">Location</a></li></ul></div>
+            <div><h3>Sales</h3><ul><li><a href="tel:+919830011551">+91 98300 11551</a></li><li><a href="mailto:sales@nkrealtors.com">sales@nkrealtors.com</a></li><li><a href="booking.html">Request a visit</a></li></ul></div>
+        </div><div class="inner-footer-bottom"><span>RERA: WBRERA/P/SOU/2024/001225</span><a href="../index.html">Back to home</a></div></div></footer>
+    </div>
+    <script src="../pages.js" defer></script>
+</body>
+</html>
